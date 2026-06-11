@@ -8,3 +8,7 @@ suava na nave
 suave piram 
 
 e vc ta suave??
+
+oq esta fazendo de bom 
+
+tudo encima ??
